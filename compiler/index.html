@@ -1,0 +1,21 @@
+<!-- Every browser will understand this compiler process -->
+<script>
+    function f1() {
+        var title = "User login"
+        var login = `
+        <h2>${title}</h2>
+        <dl>
+            <dt>Name</dt>
+            <dd><input type="text"></dd>
+            <dt>Password</dt>
+            <dd><input type"password"></dd>
+        </dl>    
+        `
+        document.write(login);
+    }
+    f1();
+</script>
+<!-- Then why we need a special compiler. --> m
+<!--  It is bcz to handle the concept of differential loading -->
+<!-- It means if browser did not understand modern  way then it will convert and give them in old way and vice versa. -->
+<!-- Mens the library will be trnslated according to the request type or the devices.  -->
